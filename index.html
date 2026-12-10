@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sofia Angela Del Valle — Portfolio</title>
+<meta name="claude:search" content="A dark, interactive one-page portfolio website for a remote administrative, operations and client support assistant. Visitors can swing and flip a hanging luggage tag with her portrait, project stacks fan out to reveal sample work, and scroll through results, services, certifications, tools, rates and client testimonials. Near-black background with crimson glows and gold accents, bold sans headings, like a modern creative personal site.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Plus+Jakarta+Sans:wght@700;800&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, playful-luxe, after-dark — a premium assistant with personality.
+   IDEA: a luggage tag for a logistics pro — hand her your tasks and they arrive done.
+   PICTURE: a swinging, flippable luggage tag on a pink satin ribbon with a bow; fanned project stacks with 3D tilt.
+   COLOUR and TYPE: near-black wine ground, crimson glow, gold accent; Plus Jakarta Sans 800 + DM Sans + Playfair italic accents.
+   LAYOUT: full-bleed dark bands, a tilted gold marquee, crimson spotlight band for work, content to 1180px. */
+:root{color-scheme:dark;--bg:#0e0508;--bg2:#160910;--ink:#f7eaee;--soft:#c3a7b0;--line:#ffffff17;--card:#ffffff08;--gold:#e6bf72;--gold2:#f7dfa6;--rose:#f08aa8;--crim:#b3163f;--wine:#5a1528}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Plus Jakarta Sans","DM Sans",sans-serif;font-weight:800;line-height:1.04;margin:0;text-wrap:balance;letter-spacing:-.025em}
+h2{font-size:clamp(34px,5vw,58px)}
+em{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:500;letter-spacing:0;color:var(--gold)}
+.band{position:relative;isolation:isolate;overflow:clip;padding:clamp(64px,8vw,120px) max(5vw,18px)}.in{max-width:1180px;margin:auto}
+.glow::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(40% 50% at var(--gx,80%) var(--gy,20%),#b3163f38,transparent 70%),radial-gradient(35% 45% at 5% 95%,#e6bf7214,transparent 70%)}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--rose);margin-bottom:14px}
+.kick::before{content:"";width:12px;height:12px;background:var(--gold);clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);animation:tw 3.2s ease-in-out infinite}
+@keyframes tw{50%{transform:scale(1.25) rotate(45deg)}}
+.lead{color:var(--soft);max-width:540px;margin:16px 0 0;font-size:17px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px 40px;margin-bottom:clamp(30px,4vw,50px)}
+.big{font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:clamp(40px,5vw,60px);line-height:1;letter-spacing:-.03em;background:linear-gradient(180deg,var(--gold2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;backdrop-filter:blur(8px);transition:transform .5s cubic-bezier(.2,.8,.2,1),border-color .5s,box-shadow .5s}
+.card:hover{transform:translateY(-4px);border-color:#f08aa855;box-shadow:0 24px 50px -24px #b3163f99}
+.pill{display:inline-block;font-size:13px;font-weight:500;padding:5px 12px;border-radius:99px;border:1px solid var(--line);background:#ffffff08;white-space:nowrap}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:99px;background:var(--gold);color:#2a0a14;font-weight:700;text-decoration:none;border:0;font-size:15px;cursor:pointer;transition:transform .3s,box-shadow .3s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 0 6px #e6bf721f,0 12px 36px -8px #e6bf72aa}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid #ffffff40}.btn.ghost:hover{border-color:var(--gold);box-shadow:none}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.ticks{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px}.ticks li{padding-left:28px;position:relative}.ticks li::before{content:"";position:absolute;left:2px;top:.45em;width:14px;height:8px;border:2px solid var(--gold);border-top:0;border-right:0;transform:rotate(-45deg)}
+img{display:block;max-width:100%}.zoom{cursor:zoom-in}
+.js .rv{opacity:0;transform:translateY(30px);filter:blur(6px);transition:opacity 1s cubic-bezier(.2,.8,.2,1),transform 1s cubic-bezier(.2,.8,.2,1),filter 1s}.js .rv.on{opacity:1;transform:none;filter:none}
+#orb{position:fixed;left:0;top:0;width:420px;height:420px;margin:-210px 0 0 -210px;border-radius:50%;pointer-events:none;z-index:2;background:radial-gradient(circle,#f08aa840,#b3163f1c 35%,transparent 68%);mix-blend-mode:screen;opacity:0;transition:opacity .6s}
+#dot{position:fixed;left:0;top:0;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:#ffd6e2;box-shadow:0 0 14px 4px #f08aa8aa;pointer-events:none;z-index:60;opacity:0;transition:opacity .4s,width .25s,height .25s,margin .25s}
+#dot.big{width:34px;height:34px;margin:-17px 0 0 -17px;background:#ffd6e233}
+#dust{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:3;mix-blend-mode:screen}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}#dust,#orb,#dot{display:none}.js .rv{opacity:1;transform:none;filter:none}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:40;background:#0e0508cc;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .in{display:flex;align-items:center;gap:20px;padding:12px max(5vw,18px);max-width:none}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:17px;color:#fff;text-decoration:none;margin-right:auto;white-space:nowrap}
+.logo i{width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--gold2),var(--crim) 70%);box-shadow:0 0 16px #b3163faa}
+.links{display:flex;gap:2px}.links a{color:var(--soft);text-decoration:none;font-size:14px;padding:8px 11px;border-radius:99px;white-space:nowrap;transition:color .3s,background .3s}.links a:hover{color:#fff;background:#ffffff0f}
+nav .btn{min-height:40px;padding:0 18px;font-size:14px}
+@media(max-width:920px){.links{display:none}}
+</style>
+<nav><div class="in"><a class="logo" href="#top"><i></i>Sofia Del Valle</a>
+<div class="links"><a href="#results">Results</a><a href="#experience">Experience</a><a href="#services">Services</a><a href="#work">Work</a><a href="#rates">Rates</a><a href="#testimonials">Kind words</a></div>
+<a class="btn" href="#contact">Book a free call</a></div></nav>
+
+<style>
+.hero{padding-top:0;padding-bottom:clamp(40px,5vw,70px);--gx:72%;--gy:40%}
+.ghostname{position:absolute;inset:auto 0 6% 0;z-index:-1;text-align:center;font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:clamp(120px,25vw,380px);line-height:.8;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.5px #ffffff12;pointer-events:none;white-space:nowrap}
+.hg{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,60px);align-items:center}
+.htxt{padding-top:clamp(60px,9vw,130px)}
+.hero h1{font-size:clamp(44px,6.4vw,86px)}
+.hero h1 em{display:inline;background:linear-gradient(100deg,var(--gold) 20%,var(--gold2) 45%,var(--rose) 70%,var(--gold) 90%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 7s ease-in-out infinite;padding-right:.06em}
+@keyframes sheen{50%{background-position:100% 0}}
+.role{font-size:clamp(17px,1.8vw,20px);color:var(--ink);margin:22px 0 0;max-width:560px}.role b{color:var(--gold);font-weight:500}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.scrollhint{display:flex;align-items:center;gap:10px;margin-top:34px;font-size:13px;color:var(--soft)}.scrollhint span{width:22px;height:34px;border:1.5px solid #ffffff40;border-radius:12px;position:relative}.scrollhint span::after{content:"";position:absolute;left:50%;top:6px;width:4px;height:7px;margin-left:-2px;border-radius:2px;background:var(--gold);animation:wheel 1.8s infinite}
+@keyframes wheel{to{transform:translateY(12px);opacity:0}}
+.htxt>*{animation:rise 1.2s cubic-bezier(.2,.8,.2,1) both}.htxt>*:nth-child(2){animation-delay:.12s}.htxt>*:nth-child(3){animation-delay:.24s}.htxt>*:nth-child(4){animation-delay:.36s}.htxt>*:nth-child(5){animation-delay:.48s}
+@keyframes rise{from{opacity:0;transform:translateY(26px);filter:blur(8px)}}
+/* hanging luggage tag: swing, drag, flip */
+.stage{position:relative;align-self:start;height:760px;--tw:280px}
+.rig{position:absolute;top:0;left:50%;width:var(--tw);margin-left:calc(var(--tw)/-2);transform-origin:50% 0;will-change:transform}
+.ribbon{width:24px;height:196px;margin:auto;position:relative;background:linear-gradient(90deg,#c97890,#f7c9d5 38%,#fbe0e7 48%,#e8a0b4 62%,#c97890);box-shadow:0 0 24px #f08aa855}
+.ribbon::before{content:"";position:absolute;inset:0 3px;border-left:1px dashed #ffffffa0;border-right:1px dashed #ffffffa0}
+.bow{position:absolute;left:50%;top:154px;width:120px;margin-left:-60px;z-index:3;overflow:visible;filter:drop-shadow(0 4px 6px #0007)}
+.flip{position:relative;margin-top:-10px;perspective:1300px;cursor:grab;touch-action:none}.flip:active{cursor:grabbing}
+.ltag{position:relative;width:var(--tw);aspect-ratio:.6;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.3,1.4,.4,1)}
+.flip.back .ltag{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flip::after{content:"";position:absolute;left:10%;right:10%;top:18%;bottom:-3%;z-index:-1;border-radius:30px;background:#000;box-shadow:0 0 60px 10px #b3163f55;filter:blur(26px);opacity:.75;pointer-events:none}
+.face>div{position:absolute;inset:0;clip-path:polygon(24% 0,76% 0,100% 12%,100% 96.4%,99.2% 98.2%,97% 99.5%,94% 100%,6% 100%,3% 99.5%,.8% 98.2%,0 96.4%,0 12%);background:radial-gradient(120% 70% at 30% 0%,#fff9f2,#f3e1d4 60%,#e9cdbd);color:#3a1620;padding:58px 18px 18px;display:flex;flex-direction:column}
+.face>div::before{content:"";position:absolute;inset:0;opacity:.18;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.eye{position:absolute;left:50%;top:14px;width:30px;height:30px;margin-left:-15px;border-radius:50%;background:#0e0508;box-shadow:0 0 0 5px #d8b06a,0 0 0 6px #8a6428,inset 0 2px 4px #000;z-index:2}
+.photo{position:relative;flex:1 1 auto;min-height:0;border-radius:12px;overflow:hidden;box-shadow:0 0 0 4px #fff,0 6px 16px #3a162033}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.stamp{position:absolute;right:-8px;bottom:-14px;width:84px;height:84px;border-radius:50%;border:2.5px solid #8a2440;color:#8a2440;display:grid;place-items:center;text-align:center;font:800 10px/1.15 "Plus Jakarta Sans",sans-serif;letter-spacing:.06em;transform:rotate(-14deg);background:#fff9f2dd;box-shadow:inset 0 0 0 4px #fff9f2,inset 0 0 0 5.5px #8a2440}
+.tn{margin-top:14px;font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:20px;letter-spacing:-.02em;line-height:1.1}
+.tr{font-size:12.5px;color:#8a2440;font-weight:700;margin-top:4px}
+.perf{margin-top:12px;border-top:2px dashed #3a162033;padding-top:10px;display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#6b4a52}
+.bars{width:92px;height:22px;background:repeating-linear-gradient(90deg,#3a1620 0 2px,transparent 2px 4px,#3a1620 4px 5px,transparent 5px 8px,#3a1620 8px 11px,transparent 11px 13px)}
+.sheen{position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 35%,#ffffff66 48%,transparent 60%);background-size:300% 100%;background-position:var(--sx,60%) 0;mix-blend-mode:soft-light}
+.bk{transform:rotateY(180deg)}
+.bk>div{gap:0;padding-top:68px}
+.lab{font:800 12px "Plus Jakarta Sans",sans-serif;letter-spacing:.08em;color:#fff;background:#5a1528;border-radius:6px;padding:6px 10px;display:flex;justify-content:space-between}
+.bk dl{margin:10px 0 0;display:grid}.bk dl>div{padding:8px 0;border-bottom:1px solid #3a162022}
+.bk dt{font-size:10.5px;font-weight:700;color:#8a2440}.bk dd{margin:1px 0 0;font-size:13.5px;font-weight:500;overflow-wrap:anywhere}
+.bk .tip{margin-top:auto;padding-top:10px;display:flex;justify-content:space-between;align-items:end;font-size:11px;color:#6b4a52}
+.chipx{position:absolute;z-index:4;background:#1d0b12cc;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid #ffffff22;border-radius:16px;padding:12px 15px;box-shadow:0 24px 50px -18px #000c;animation:bob 7s ease-in-out infinite,rise 1.1s cubic-bezier(.2,.8,.2,1) .9s backwards}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.chipx small{display:block;font-size:11px;font-weight:700;color:var(--rose);margin-bottom:4px}
+.clock.inl{position:relative;display:inline-block;margin-top:34px;animation:rise 1.2s cubic-bezier(.2,.8,.2,1) .6s both}.clock .z{display:flex;gap:14px}.clock b{display:block;font-family:"Plus Jakarta Sans",sans-serif;font-size:19px;letter-spacing:-.02em;white-space:nowrap}.clock span{font-size:12px;color:var(--soft)}
+.live{display:inline-block;width:7px;height:7px;border-radius:50%;background:#4ade80;box-shadow:0 0 8px #4ade80;margin-right:6px}
+.hint{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:center;align-items:center;gap:8px;font-size:13px;color:var(--soft)}.hint::before,.hint::after{content:"";width:24px;height:1px;background:#ffffff40}
+@media(max-width:820px){.hg{grid-template-columns:1fr}.htxt{padding-top:20px}.stage{order:-1;height:600px;--tw:236px}.ribbon{height:156px}.bow{top:127px;width:96px;margin-left:-48px}.tn{font-size:17px}.face>div{padding:52px 14px 14px}.stamp{width:70px;height:70px;font-size:8.5px}.bk>div{padding-top:60px}.bk dl>div{padding:5px 0}.bk dd{font-size:12.5px}}
+</style>
+<header id="top" class="band glow hero"><div class="ghostname" aria-hidden="true">SOFIA</div><div class="in hg">
+<div class="htxt">
+<div class="kick">Virtual assistant · Manila, Philippines</div>
+<h1>Dependable, detail-driven and always <em>a step ahead.</em></h1>
+<p class="role">I’m <b>Sofia Angela Del Valle</b>: administrative, client relations, business operations and logistics coordination for US and Canada businesses. I treat your business like it’s my own.</p>
+<div class="cta"><a class="btn" href="#contact">Book a free call</a><a class="btn ghost" href="#work">See my work</a></div>
+<div class="chipx clock inl"><small><span class="live"></span>Working your hours</small><div class="z"><div><b id="tny">--:--</b><span>New York</span></div><div><b id="tmn">--:--</b><span>Manila</span></div></div></div>
+</div>
+<div class="stage" id="stage">
+<div class="rig" id="rig">
+<div class="ribbon" aria-hidden="true"></div>
+<svg class="bow" viewBox="0 0 120 80" aria-hidden="true"><defs><linearGradient id="bw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f9cdd8"/><stop offset=".55" stop-color="#e8a0b4"/><stop offset="1" stop-color="#c9728c"/></linearGradient></defs>
+<path d="M56 36 C40 50 34 66 28 78 L40 74 L44 80 C50 64 54 50 60 40Z" fill="#d9879d"/><path d="M64 36 C80 50 86 66 92 78 L80 74 L76 80 C70 64 66 50 60 40Z" fill="#d9879d"/>
+<path d="M60 34 C44 10 14 8 10 22 C6 38 34 44 60 38Z" fill="url(#bw)" stroke="#b9627c" stroke-width="1.2"/><path d="M60 34 C76 10 106 8 110 22 C114 38 86 44 60 38Z" fill="url(#bw)" stroke="#b9627c" stroke-width="1.2"/>
+<path d="M22 22 C32 18 46 24 54 32" stroke="#fff" stroke-opacity=".55" stroke-width="2" fill="none"/><path d="M98 22 C88 18 74 24 66 32" stroke="#fff" stroke-opacity=".35" stroke-width="2" fill="none"/>
+<rect x="52" y="28" width="16" height="16" rx="6" fill="#e8a0b4" stroke="#b9627c" stroke-width="1.2"/></svg>
+<div class="flip" id="flip" role="button" tabindex="0" aria-label="Luggage tag. Drag to swing, click or press Enter to flip">
+<div class="ltag">
+<div class="face fr"><div><span class="eye"></span>
+<div class="photo"><img src="img/portrait.jpg" alt="Portrait of Sofia Angela Del Valle" draggable="false"><span class="stamp">HANDLED<br>WITH<br>CARE ✦</span></div>
+<div class="tn">Sofia Angela<br>Del Valle</div><div class="tr">Admin, operations &amp; logistics</div>
+<div class="perf"><span>MNL → USA · US hours</span><span class="bars"></span></div>
+<span class="sheen"></span></div></div>
+<div class="face bk"><div><span class="eye"></span>
+<div class="lab"><span>SHIPPING LABEL</span><span>PRIORITY</span></div>
+<dl><div><dt>From</dt><dd>Your busy desk</dd></div><div><dt>To</dt><dd>Sofia Del Valle · Manila, PH</dd></div><div><dt>Contents</dt><dd>Admin, ops, CRM, travel &amp; social</dd></div><div><dt>Delivery</dt><dd>Your US business hours</dd></div><div><dt>Contact</dt><dd>sofiadelvalle273@gmail.com</dd></div></dl>
+<div class="tip"><span>Click to flip back</span><span class="bars"></span></div>
+<span class="sheen"></span></div></div>
+</div></div></div>
+<div class="hint">Drag the tag · click to flip</div>
+</div>
+</div></header>
+
+<style>
+.mq{position:relative;z-index:5;background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold));color:#2a0a14;transform:rotate(-2deg);margin:-10px -20px 0;padding:14px 0;overflow:hidden;box-shadow:0 0 50px #e6bf7244}
+.mq2{background:var(--crim);color:#fff;transform:rotate(1.5deg);margin:-46px -20px 0;opacity:.85;z-index:4;box-shadow:none}
+.mq div{display:flex;width:max-content;animation:mq 38s linear infinite}.mq2 div{animation-direction:reverse;animation-duration:46s}
+.mq span{font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:clamp(16px,1.8vw,21px);padding:0 22px;white-space:nowrap;display:flex;align-items:center;gap:44px}
+.mq span::after{content:"✦"}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div style="overflow:clip;padding:30px 0 50px"><div class="mq" aria-hidden="true"><div id="mq1"></div></div><div class="mq mq2" aria-hidden="true"><div id="mq2"></div></div></div>
+
+<style>
+.about{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:start}
+.about p{margin:0 0 14px;font-size:18px;color:var(--soft)}.about p b{color:var(--ink);font-weight:500}
+.about blockquote{margin:22px 0 0;font-family:"Playfair Display",serif;font-style:italic;font-size:clamp(22px,2.4vw,28px);line-height:1.3;color:var(--gold)}
+.traits{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+@media(max-width:760px){.about{grid-template-columns:1fr}}
+</style>
+<section class="band glow" id="about" style="--gx:10%;--gy:30%"><div class="in about">
+<div><div class="kick">Meet Sofia</div><h2>Hi, I’m Sofia. I take <em>real ownership</em> of every task.</h2></div>
+<div><p>I started in admin support and quickly became the person teams trusted with more, growing into running day-to-day operations for a US-based company.</p>
+<p>I’m known for being <b>calm under pressure, quick to respond and meticulous with details</b>. I communicate clearly, follow through on every commitment and treat your business like it’s my own.</p>
+<div class="traits"><span class="pill">Detail-oriented</span><span class="pill">Fast learner</span><span class="pill">Problem solver</span><span class="pill">Reliable &amp; proactive</span></div></div>
+</div></section>
+
+<style>
+.res{display:grid;grid-template-columns:1.25fr 1fr;gap:18px}
+.hit{position:relative;overflow:hidden;background:linear-gradient(150deg,var(--gold2),var(--gold) 55%,#c98f3e);color:#2a0a14;border-radius:24px;padding:clamp(26px,3vw,40px);display:flex;flex-direction:column;justify-content:space-between;gap:22px;box-shadow:0 30px 80px -30px #e6bf7288}
+.hit::after{content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,#fff8,transparent 70%)}
+.hit .n{font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:clamp(80px,11vw,140px);line-height:.85;letter-spacing:-.05em}
+.hit p{font-size:19px;font-weight:500;margin:12px 0 0;max-width:380px}
+.hit .via{border-top:1px solid #0002;padding-top:16px;font-size:13px;font-weight:700}.hit .via div{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.hit .via span{background:#2a0a14;color:#fff;border-radius:99px;padding:5px 12px;font-weight:500;white-space:nowrap}
+.stk{display:grid;gap:18px}.st{display:flex;align-items:center;gap:22px}.st .big{flex:none;min-width:6.2ch;white-space:nowrap;font-size:clamp(34px,3.6vw,50px);padding-right:.05em}.st p{flex:1;margin:0;color:var(--soft)}
+@media(max-width:760px){.res{grid-template-columns:1fr}}
+</style>
+<section class="band glow" id="results" style="--gx:90%;--gy:60%"><div class="in">
+<div class="head"><div><div class="kick">Results</div><h2>Results from <em>real client work</em></h2></div><p class="lead" style="max-width:340px">Admin support that shows up in sales, growth and smoother operations.</p></div>
+<div class="res">
+<div class="hit"><div><div style="font-size:13px;font-weight:700">Sales &amp; client results</div><div class="n" data-count="60" data-pre="$" data-suf="K">$60K</div><p>in student enrollment sales closed personally in a single month</p></div>
+<div class="via">Won through<div><span>Cold calling</span><span>Inbound calls</span><span>Website inquiries</span><span>Email campaigns</span></div></div></div>
+<div class="stk">
+<div class="card st"><div class="big" data-count="10000" data-suf="+">10,000+</div><p>followers gained for a client in one month</p></div>
+<div class="card st"><div class="big" data-count="10" data-suf="+">10+</div><p>viral short-form videos, up to 88K views each</p></div>
+<div class="card st"><div class="big" data-count="3" data-suf="+ yrs">3+ yrs</div><p>of admin support, including remote work for US and Canada businesses</p></div>
+</div></div></div></section>
+
+<style>
+.exp{display:grid;grid-template-columns:.7fr 1.3fr;gap:clamp(28px,5vw,64px)}
+.nums{display:flex;gap:30px;margin-top:30px}.nums p{margin:6px 0 0;color:var(--soft);font-size:14px;max-width:150px}
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:12px;position:relative}
+.tl::before{content:"";position:absolute;left:9px;top:14px;bottom:14px;width:2px;background:linear-gradient(var(--gold),var(--crim),transparent)}
+.tl li{position:relative;padding-left:40px}.tl li::before{content:"";position:absolute;left:3px;top:26px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--rose)}
+.job h3{font-family:"DM Sans",sans-serif;font-size:17px;font-weight:700;letter-spacing:0}
+.job .co{color:var(--rose);font-size:14px;font-weight:500;margin:2px 0 6px}.job p{margin:0;color:var(--soft);font-size:15px}
+.jt{display:flex;flex-wrap:wrap;gap:6px 10px;justify-content:space-between;align-items:start}.tags{display:flex;gap:6px}
+.tag{font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;background:#ffffff14;white-space:nowrap}.tag.g{background:var(--gold);color:#2a0a14}
+.top{background:linear-gradient(135deg,#5a1528,#2a0a14);border-color:#e6bf7255}.top .co{color:var(--gold)}
+.tl li:has(.top)::before{background:var(--gold);border-color:var(--gold);box-shadow:0 0 14px var(--gold)}
+@media(max-width:760px){.exp{grid-template-columns:1fr}}
+</style>
+<section class="band" id="experience"><div class="in exp">
+<div><div class="kick">Experience</div><h2>Where I’ve <em>worked</em></h2><p class="lead">From a CPA office in Manila to running operations for US and Canada businesses.</p>
+<div class="nums"><div><div class="big">5</div><p>roles across admin, operations and sales</p></div><div><div class="big">4</div><p>remote roles with US and Canada companies</p></div></div></div>
+<ol class="tl" id="jobs"></ol>
+</div></section>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.svc h3{font-family:"DM Sans",sans-serif;font-size:16px;font-weight:700;letter-spacing:0;display:flex;gap:10px;align-items:center}
+.svc h3 i{flex:none;width:30px;height:30px;border-radius:50%;background:#b3163f33;border:1px solid #f08aa855;color:var(--gold2);display:grid;place-items:center;font-style:normal;font-size:12px}
+.svc p{margin:8px 0 0;color:var(--soft);font-size:15px}
+.svc .card{display:flex;flex-direction:column}.proof{align-self:flex-start;margin-top:auto;padding-top:14px;font-size:12px;font-weight:700;color:var(--gold);display:flex;align-items:center;gap:6px}.proof::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 8px var(--gold)}
+.promise{display:flex;flex-wrap:wrap;gap:10px 26px;margin:0 0 26px;padding:0;list-style:none}.promise li{position:relative;padding-left:24px;font-weight:500}.promise li::before{content:"";position:absolute;left:2px;top:.45em;width:12px;height:7px;border:2px solid var(--gold);border-top:0;border-right:0;transform:rotate(-45deg)}
+.svc .feat{background:linear-gradient(150deg,#b3163f55,#5a152855);border-color:#f08aa866}
+.split{margin-top:clamp(56px,7vw,96px)}
+@media(max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.svc{grid-template-columns:1fr}}
+</style>
+<section class="band glow" id="services" style="--gx:15%;--gy:15%"><div class="in">
+<div class="head"><div><div class="kick">Services</div><h2>Admin, operations &amp; <em>client support</em></h2><p class="lead">The day-to-day work that keeps your business running smoothly, from your inbox to your books to your clients.</p></div><div style="display:flex;align-items:center;gap:12px"><span class="big">12</span><span style="color:var(--soft);max-width:120px">services, backed by real client work</span></div></div>
+<ul class="promise"><li>Detail-oriented and accurate</li><li>Discreet with confidential data</li><li>Works your US business hours</li></ul>
+<div class="svc" id="admin"></div>
+<div class="head split"><div><div class="kick">Services</div><h2>Content, social &amp; <em>design</em></h2></div><div style="display:flex;align-items:center;gap:12px"><span class="big">10,000+</span><span style="color:var(--soft);max-width:150px">followers gained for a client in one month</span></div></div>
+<div class="svc" id="content"></div>
+</div></section>
+
+<style>
+.workband{background:radial-gradient(70% 90% at 70% 40%,#a3163d,#5a1528 45%,#22070f 90%);--gx:60%;--gy:50%}
+.workband .lead{color:#f1cfd8}
+.decks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(22px,3vw,40px);margin-top:20px}
+.deck{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:18px;--rx:0deg;--ry:0deg}
+.deck:focus-visible{outline:3px solid var(--gold);outline-offset:8px;border-radius:18px}
+.pile{position:relative;aspect-ratio:1.15;perspective:1000px}
+.pile .sh{position:absolute;inset:6% 8%;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 26px 50px -20px #000d,0 0 0 1px #ffffff33;transition:transform .8s cubic-bezier(.2,.9,.25,1.2)}
+.pile .sh img{width:100%;height:100%;object-fit:cover;object-position:var(--op,top)}
+.pile .sh.txt{background:linear-gradient(150deg,#f9e3e8,#eab4c3);color:#5a1528;display:flex;align-items:flex-end;padding:18px;font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:18px;letter-spacing:-.02em}
+.pile .s3{transform:rotate(-7deg) translate(-4%,3%)}.pile .s2{transform:rotate(5deg) translate(4%,2%)}
+.pile .s1{transform:rotateX(var(--rx)) rotateY(var(--ry));transition:transform .25s ease-out}
+.pile .s1::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,#ffffff70 46%,#f7dfa655 52%,transparent 66%);background-size:250% 100%;background-position:var(--shx,80%) 0;mix-blend-mode:soft-light;pointer-events:none}
+.deck:hover .s3,.deck:focus-visible .s3{transform:rotate(-16deg) translate(-26%,4%)}
+.deck:hover .s2,.deck:focus-visible .s2{transform:rotate(13deg) translate(26%,2%)}
+.deck:hover .s1,.deck:focus-visible .s1{transform:translateY(-6%) rotateX(var(--rx)) rotateY(var(--ry)) scale(1.03)}
+.deck .lbl{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:end;gap:12px}
+.deck h3{font-size:22px}.deck p{margin:4px 0 0;color:#f1cfd8;font-size:14px}
+.deck .go{flex:none;width:44px;height:44px;border-radius:50%;border:1.5px solid #ffffff55;display:grid;place-items:center;font-size:18px;transition:background .3s,color .3s,transform .4s}
+.deck:hover .go{background:var(--gold);color:#2a0a14;border-color:var(--gold);transform:rotate(-45deg)}
+@media(max-width:860px){.decks{grid-template-columns:1fr;max-width:380px;margin-inline:auto;gap:56px}.pile .s3,.deck:hover .s3{transform:rotate(-9deg) translate(-9%,3%)}.pile .s2,.deck:hover .s2{transform:rotate(7deg) translate(9%,2%)}}
+</style>
+<section class="band glow workband" id="work"><div class="in">
+<div class="head"><div><div class="kick" style="color:var(--gold2)">Sample work</div><h2>Work worth a <em style="color:var(--gold2)">closer look</em></h2><p class="lead">Financial models, website mockups, graphic design and short-form video. Pick a stack to look inside.</p></div></div>
+<div class="decks" id="envs"></div>
+</div></section>
+
+<style>
+#panel{position:fixed;inset:0;z-index:70;display:none;place-items:center;padding:16px;background:#0e0508d9;backdrop-filter:blur(10px)}
+#panel.on{display:grid;animation:fade .4s}@keyframes fade{from{opacity:0}}
+.pbox{width:min(1100px,100%);max-height:92vh;overflow:auto;background:linear-gradient(160deg,#2a0a14,#160910);border:1px solid #f08aa844;border-radius:24px;padding:clamp(22px,3vw,40px);box-shadow:0 40px 120px #000,0 0 80px -20px #b3163f88;animation:pop .6s cubic-bezier(.3,1.3,.5,1)}
+@keyframes pop{from{transform:translateY(40px) scale(.94);opacity:0}}
+.ptop{display:flex;justify-content:space-between;gap:16px;align-items:start}.ptop h3{font-size:clamp(28px,3.4vw,40px)}
+.x{flex:none;width:46px;height:46px;border-radius:50%;border:1px solid #ffffff33;background:#ffffff0d;color:#fff;font-size:22px;cursor:pointer}
+.pgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;margin-top:20px;align-items:start}
+.pimgs{display:grid;grid-template-columns:repeat(var(--c,1),minmax(0,1fr));gap:12px}.pimgs figure{margin:0}.pimgs img{border-radius:12px;background:#fff;width:100%;box-shadow:0 20px 40px -20px #000}.pimgs figcaption{font-size:13px;color:var(--soft);margin-top:6px}
+.pgrid .btn{margin-top:22px}
+@media(max-width:760px){.pgrid{grid-template-columns:1fr}}
+</style>
+<div id="panel" role="dialog" aria-modal="true" aria-labelledby="ptitle"><div class="pbox"><div class="ptop"><div><div class="kick" id="pkick"></div><h3 id="ptitle"></h3></div><button class="x" id="pclose" aria-label="Close">×</button></div><div class="pgrid"><div><p class="lead" id="pdesc" style="margin-top:0"></p><ul class="ticks" id="pticks"></ul><a class="btn" id="plink" target="_blank" rel="noopener"></a></div><div class="pimgs" id="pimgs"></div></div></div></div>
+
+<style>
+.certs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.cert{padding:0;overflow:hidden}.cert img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#fff}
+.cert div{padding:16px 18px 20px}.cert small{display:flex;justify-content:space-between;gap:8px;font-size:12px;font-weight:700;color:var(--rose)}
+.cert h3{font-family:"DM Sans",sans-serif;font-size:16px;font-weight:700;letter-spacing:0;margin:6px 0 4px}.cert p{margin:0;color:var(--soft);font-size:14px}
+.creds{display:flex;flex-wrap:wrap;gap:12px 44px;margin-top:16px;padding:20px 26px}.creds b{color:var(--gold);font-family:"Plus Jakarta Sans",sans-serif;font-size:18px;display:block}.creds span{font-size:14px;color:var(--soft)}
+.mc{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;margin-top:clamp(40px,5vw,60px);align-items:center}
+.mc img{border-radius:14px;box-shadow:0 30px 60px -20px #000,0 0 60px -20px #e6bf7255;transform:rotate(-2deg)}
+.mc h4{font-size:13px;font-weight:700;color:var(--rose);margin:16px 0 2px}.mc p{margin:0;color:var(--soft);font-size:15px}
+.mc .tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+@media(max-width:860px){.certs{grid-template-columns:1fr 1fr}.mc{grid-template-columns:1fr}}@media(max-width:560px){.certs{grid-template-columns:1fr}}
+</style>
+<section class="band glow" id="certifications"><div class="in">
+<div class="head"><div><div class="kick">Certifications</div><h2>Certifications &amp; <em>training</em></h2></div><div style="display:flex;align-items:center;gap:12px"><span class="big">63</span><span style="color:var(--soft);max-width:160px">hours of virtual assistant and project training</span></div></div>
+<div class="certs">
+<div class="card cert"><img class="zoom" src="img/cert1.jpg" alt="General Virtual Assistant Training certificate"><div><small>Freelance Academy<span>15 hrs</span></small><h3>General Virtual Assistant Training</h3><p>Email, calendar, admin support, CRM and projects</p></div></div>
+<div class="card cert"><img class="zoom" src="img/cert2.jpg" alt="Social Media Marketing certificate"><div><small>Freelance Academy<span>15 hrs</span></small><h3>Social Media Marketing</h3><p>Content, video editing, SEO and Facebook Ads</p></div></div>
+<div class="card cert"><img class="zoom" src="img/cert3.jpg" alt="Real Estate Virtual Assistant certificate"><div><small>Freelance Academy<span>9 hrs</span></small><h3>Real Estate Virtual Assistant</h3><p>Listings, transactions and real estate CRMs</p></div></div>
+</div>
+<div class="card creds"><div><b>C2 English</b><span>Proficiency (CEFR)</span></div><div><b>TEFL</b><span>Certified</span></div><div><b>Dean’s Lister</b><span>BSBA Financial Management</span></div></div>
+<div class="mc"><img class="zoom" src="img/cert4.jpg" alt="Masterclass in Project Management and Logistics certificate">
+<div><div class="kick">Latest masterclass · 12 hrs</div><h3 style="font-size:clamp(24px,3vw,32px)">Masterclass in Project Management &amp; Logistics Virtual Assistant</h3><p style="margin-top:8px">AZE Vector Global Training Corporation · 2-day, 12-hour course · Nov 28–29, 2026</p>
+<h4>Executive assistance</h4><p>Inbox and email management, calendar and time-zone management, Google Workspace and Gmail productivity, client collaboration.</p>
+<h4>Project management</h4><p>Current project management trends, Monday.com workflows, boards and KPI tracking, Trello Kanban boards, content calendars.</p>
+<h4>Logistics &amp; supply chain</h4><p>Air, ocean, land and rail logistics, shipment lifecycle, domestic and international freight, customs, Incoterms, delay management.</p>
+<div class="tools"><span class="pill">Monday.com &amp; Trello</span><span class="pill">Freight &amp; customs</span><span class="pill">Track &amp; trace</span></div></div></div>
+</div></section>
+
+<style>
+.tk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.tk h3{font-family:"DM Sans",sans-serif;font-size:16px;font-weight:700;letter-spacing:0}.tk small{color:var(--soft);font-size:13px}
+.tk .tg{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.tk .pill{font-size:13px;padding:3px 10px}
+.tk .feat{background:linear-gradient(150deg,#e6bf7226,#b3163f26);border-color:#e6bf7266}
+@media(max-width:960px){.tk{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.tk{grid-template-columns:1fr}.tk .card{grid-column:auto!important}}
+.dev{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:clamp(56px,7vw,90px)}
+.dv{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center}.dv img{border-radius:12px;width:100%;aspect-ratio:4/3;object-fit:cover}
+.dv h3{font-family:"DM Sans",sans-serif;font-size:18px;font-weight:700;letter-spacing:0;display:flex;gap:8px;align-items:center;flex-wrap:wrap}.dv .tg{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.dv .pill{font-size:12px;padding:2px 9px}.dv p{margin:0;font-size:14px;color:var(--soft)}
+@media(max-width:900px){.dev{grid-template-columns:1fr}}@media(max-width:480px){.dv{grid-template-columns:1fr}}
+</style>
+<section class="band glow" id="toolkit" style="--gx:85%;--gy:10%"><div class="in">
+<div class="head"><div><div class="kick">Toolkit</div><h2>Tools I <em>work with</em></h2></div><div style="display:flex;gap:30px"><div style="display:flex;align-items:center;gap:10px"><span class="big">48</span><span style="color:var(--soft);max-width:90px">tools I use with confidence</span></div><div style="display:flex;align-items:center;gap:10px"><span class="big">7</span><span style="color:var(--soft);max-width:90px">areas of daily work</span></div></div></div>
+<div class="tk" id="tools"></div>
+<div class="head" style="margin-top:clamp(56px,7vw,90px);margin-bottom:0"><div><div class="kick">Work setup</div><h2>Devices I <em>work on</em></h2></div><p class="lead" style="max-width:340px">Reliable devices with a backup ready, so your work never stops.</p></div>
+<div class="dev" style="margin-top:30px">
+<div class="card dv"><img src="img/mac.jpg" alt="MacBook Air M2"><div><h3>MacBook Air M2 (2022) <span class="tag g">Main</span></h3><div class="tg"><span class="pill">Apple M2, 8-core CPU &amp; GPU</span><span class="pill">8GB RAM</span><span class="pill">256GB SSD</span><span class="pill">macOS Tahoe 26</span><span class="pill">Extension monitor</span></div><p><b>Used for:</b> daily admin and operations, meetings, content editing, research and reporting.</p></div></div>
+<div class="card dv"><img src="img/thinkpad.jpg" alt="Lenovo ThinkPad S145"><div><h3>Lenovo ThinkPad S145 <span class="tag">Backup</span></h3><div class="tg"><span class="pill">Intel Core i5-8265U</span><span class="pill">8GB DDR4 RAM</span><span class="pill">256GB SSD</span><span class="pill">Windows 11</span><span class="pill">Extension monitor</span></div><p><b>Used for:</b> backup for daily operations, data entry, spreadsheets, web research and file syncing.</p></div></div>
+</div></div></section>
+
+<style>
+.rates{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.plan{padding:clamp(26px,3vw,36px);border-radius:24px}.plan .t{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700;color:var(--rose)}
+.plan .p{font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;letter-spacing:-.04em;font-size:clamp(60px,7vw,84px);line-height:1;margin-top:14px}.plan .p span{font-family:"DM Sans",sans-serif;font-size:17px;font-weight:400;letter-spacing:0;color:var(--soft)}
+.plan .m{color:var(--soft);padding-bottom:16px;border-bottom:1px solid var(--line);margin-top:6px}.plan .m b{color:var(--ink)}
+.plan.best{background:linear-gradient(150deg,var(--gold2),var(--gold) 60%,#c98f3e);color:#2a0a14;border-color:transparent;--soft:#5e3a2a;--line:#0002;--ink:#2a0a14;--rose:#7a1230;box-shadow:0 30px 80px -30px #e6bf7299}.plan.best .ticks li::before{border-color:#7a1230}
+.incl{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;margin-top:18px}.incl b{color:var(--gold);font-size:13px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s;margin-top:clamp(56px,7vw,90px)}
+.step{padding:26px}.step::before{counter-increment:s;content:"Step " counter(s);font-size:13px;font-weight:700;color:var(--rose)}
+.step h3{font-size:22px;margin:8px 0}.step p{margin:0;color:var(--soft)}
+@media(max-width:760px){.rates,.steps{grid-template-columns:1fr}}
+</style>
+<section class="band glow" id="rates" style="--gx:50%;--gy:0%"><div class="in">
+<div class="head"><div><div class="kick">Rates</div><h2>Service <em>rates</em></h2></div><p class="lead" style="max-width:340px">Quality support. Reliable service. Every hour counts.</p></div>
+<div class="rates">
+<div class="card plan"><div class="t">Part-time</div><div class="p">$9<span> /hour</span></div><div class="m"><b>$720</b> per month · 80 hours</div><ul class="ticks"><li>80 hours of support each month</li><li>Admin, operations and client support</li><li>Works your US business hours</li></ul></div>
+<div class="card plan best"><div class="t">Full-time <span class="tag" style="background:#2a0a14;color:var(--gold2)">Best value</span></div><div class="p">$8<span> /hour</span></div><div class="m"><b>$1,280</b> per month · 160 hours</div><ul class="ticks"><li>160 hours of support each month</li><li>Admin, operations and client support</li><li>Works your US business hours</li></ul></div>
+</div>
+<div class="card incl"><b>Included in every plan</b><span>Executive &amp; admin support</span><span>CRM &amp; operations</span><span>Social media &amp; content</span><span>AI-powered workflows</span></div>
+<p style="color:var(--soft);font-size:14px;margin:14px 0 0">All rates in US dollars.</p>
+<div class="steps">
+<div class="card step"><h3>Book a free call</h3><p>Tell me your tasks, tools and priorities.</p></div>
+<div class="card step"><h3>Set up access</h3><p>I learn your systems and set up a simple workflow.</p></div>
+<div class="card step"><h3>Get to work</h3><p>Work begins, with regular updates on progress.</p></div>
+</div></div></section>
+
+<style>
+.tm{columns:3 280px;column-gap:16px}
+.tm img{width:100%;border-radius:16px;margin-bottom:16px;break-inside:avoid;box-shadow:0 24px 50px -24px #000;border:1px solid #ffffff1f;transition:transform .5s,box-shadow .5s}
+.tm img:hover{transform:translateY(-4px) rotate(-.6deg);box-shadow:0 30px 60px -24px #b3163fcc}
+</style>
+<section class="band glow" id="testimonials" style="--gx:20%;--gy:40%"><div class="in">
+<div class="head"><div><div class="kick">Client testimonies</div><h2>Kind words from <em>my clients</em></h2></div><p class="lead" style="max-width:340px">Real messages, straight from the clients and teams I’ve supported. Tap any message to enlarge it.</p></div>
+<div class="tm" id="tm"></div>
+</div></section>
+
+<style>
+.contact{text-align:center;background:radial-gradient(60% 80% at 50% 100%,#a3163d,#3a0a18 55%,var(--bg) 90%)}
+.contact h2{font-size:clamp(44px,7vw,96px);max-width:900px;margin:auto}
+.contact .lead{margin:20px auto 0}
+.ct{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:900px;margin:36px auto 0;text-align:left}
+.ct a,.ct div{display:flex;flex-direction:column;padding:16px 20px;border-radius:16px;background:#ffffff0d;border:1px solid #ffffff1f;color:#fff;text-decoration:none;transition:border-color .3s,transform .3s}
+.ct small{font-size:12px;font-weight:700;color:var(--gold)}.ct span{font-size:16px;overflow-wrap:anywhere}.ct a:hover{border-color:var(--gold);transform:translateY(-3px)}
+.verse{margin:36px auto 0;font-family:"Playfair Display",serif;font-style:italic;color:var(--gold2);max-width:560px}
+footer{background:var(--bg);color:#9c7f88;text-align:center;font-size:14px;padding:24px;border-top:1px solid var(--line)}
+@media(max-width:700px){.ct{grid-template-columns:1fr}}
+</style>
+<section class="band contact" id="contact"><div class="in">
+<div class="kick">Let’s work together</div>
+<h2>Let’s make your work <em>easier.</em></h2>
+<p class="lead">Book a free call and tell me what you’d like to hand off.</p>
+<div style="margin-top:28px"><a class="btn" href="mailto:sofiadelvalle273@gmail.com">Book a free call</a></div>
+<div class="ct"><a href="mailto:sofiadelvalle273@gmail.com"><small>Email</small><span>sofiadelvalle273@gmail.com</span></a>
+<a href="https://wa.me/639199100427" target="_blank" rel="noopener"><small>WhatsApp</small><span>+63 919 910 0427</span></a>
+<div><small>Based in</small><span>Manila, Philippines · works US hours</span></div></div>
+<p class="verse">“Commit to the Lord whatever you do, and he will establish your plans.” Proverbs 16:3</p>
+</div></section>
+<footer>© 2026 Sofia Angela Del Valle · Administrative &amp; operations support</footer>
+
+<style>
+#lb{position:fixed;inset:0;z-index:80;background:#0e0508ee;display:none;place-items:center;padding:4vw;cursor:zoom-out}#lb.on{display:grid}
+#lb img{max-height:88vh;max-width:min(1100px,92vw);border-radius:12px;box-shadow:0 30px 80px #000}
+#lb button{position:absolute;top:14px;right:14px;width:46px;height:46px;border-radius:50%;border:0;background:var(--gold);color:#2a0a14;font-size:22px;cursor:pointer}
+</style>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Enlarged image"><button aria-label="Close">×</button><img alt=""></div>
+<canvas id="dust" aria-hidden="true"></canvas><div id="orb"></div><div id="dot"></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* marquees */
+const m1=["Operations management","Client relations & sales","Scheduling & bookings","CRM & lead generation","Bookkeeping","Research & verification","Project management","Logistics coordination","Executive support"];
+const m2=["Social media","Short-form video","Copywriting","Graphic design","AI workflows","Website & UI","Reporting & data"];
+const mq=a=>{const s=a.map(x=>`<span>${x}</span>`).join('');return s+s};
+$('mq1').innerHTML=mq(m1);$('mq2').innerHTML=mq(m2);
+
+const jobs=[
+["Operations & Administrative Assistant","Cleaning Company · Vancouver, Canada","Cleaner scheduling, client bookings, SOPs and daily financial reports","Most recent","Remote"],
+["General Manager, Administrative Operations","Private Aviation Training Company · Maryland, USA","Ran daily operations and staff; closed $60K in enrollments in one month","Top role","Remote"],
+["Lead Generation Specialist","Freelance","LinkedIn prospecting and outreach campaigns, with CRM updates","","Remote"],
+["Administrative Assistant | Research Analyst","Private Debt-Buyer & Collection Company · Chicago, USA","Executive support, skip tracing, collections and tenant screening","","Remote"],
+["Administrative Assistant","Certified Public Accountant Office · Manila","Admin and light bookkeeping support, audit preparation and quarterly tax forms","","On-site"]];
+$('jobs').innerHTML=jobs.map(([t,c,d,b,w])=>`<li><div class="card job${b=='Top role'?' top':''}"><div class="jt"><h3>${t}</h3><div class="tags">${b?`<span class="tag g">${b}</span>`:''}<span class="tag">${w}</span></div></div><div class="co">${c}</div><p>${d}</p></div></li>`).join('');
+
+const svc=(id,list,feat)=>$(id).innerHTML=list.map(([t,d,pr],i)=>`<div class="card${i===feat?' feat':''}"><h3><i>${String(i+1).padStart(2,'0')}</i>${t}</h3><p>${d}</p>${pr?`<span class="proof">${pr}</span>`:''}</div>`).join('');
+svc('admin',[
+["Operations management","Running day-to-day operations and staff coordination, writing SOPs and keeping teams on schedule.","GM · Aviation training, USA"],
+["Client relations & sales","Inbound and outbound calls, website inquiries and email campaigns that turn leads into clients.","$60K closed in one month"],
+["Scheduling & bookings","Client bookings, team and cleaner schedules, meetings and agendas with notes and follow-ups.","Ops · Cleaning company, Canada"],
+["Calendar & inbox","Calendars across time zones, inbox triage and timely follow-ups, so nothing slips.","Every role"],
+["CRM & lead generation","Clean CRM records, lead tracking, LinkedIn prospecting and outreach campaigns.","Lead generation · Freelance"],
+["Bookkeeping & accounts payable","Vendor invoices and payments in Bill.com and Excel, light bookkeeping, audit prep and quarterly tax forms.","CPA office, Manila"],
+["Reporting & data","Daily financial reports, dashboards and KPI tracking in Excel and Google Sheets.","Ops · Cleaning company, Canada"],
+["Research & verification","Skip tracing, tenant screening and collections support with TLOxp, Melissa and other verification tools.","Research analyst · Chicago, USA"],
+["Project management & logistics","Monday.com and Trello boards, shipment tracking, freight and customs coordination.","Masterclass · Nov 2026"],
+["Executive support","Inbox, calendar and priorities handled for busy leaders, with discreet care for confidential data.","Debt-buyer company, USA"],
+["Vendor & client coordination","Professional communication with vendors, clients and partners, keeping everyone aligned.","Every role"],
+["Travel & events","Flights, accommodations, itineraries and event logistics, planned to the detail."]],-1);
+svc('content',[["Social media management","Planning, posting and growing engagement across platforms."],["Short-form video","Reels, TikToks and Shorts edited in CapCut and Canva."],["Copywriting & captions","Clear, on-brand captions written for each platform."],["Graphic design","Flyers, social posts and marketing materials."],["AI tools & automation","ChatGPT and Claude to speed up content, research and replies."],["Website & UI","WordPress updates and clean, easy-to-use page layouts."]],1);
+
+const tools=[["Calendar & meetings",["Google Calendar","Outlook Calendar","Google Meet","Zoom","Microsoft Teams","Calendly"]],
+["Communication",["Gmail","Outlook","Slack","Loom","RingCentral","Vimeo","Quo","AnswerForce"]],
+["AI tools",["ChatGPT","Claude","Gemini","Grok","Copilot","Higgsfield"]],
+["Workflow & finance",["CRM systems","Notion","Trello","Bill.com","Humanity","Monday.com","Asana","Flight Schedule Pro"]],
+["Office & design",["Google Workspace","Microsoft Office","Adobe Photoshop","Canva","CapCut"]],
+["Marketing & web",["Facebook","Instagram","TikTok","Skool","Meta Ads Manager","Google Ads","WordPress"]],
+["Research & verification",["Melissa.com","Totality5","Verifacto","TenantFile","TLOxp","Blackbook.com","CARFAX","Craigslist"]]];
+$('tools').innerHTML=tools.map(([t,l],i)=>`<div class="card${i==2?' feat':''}"${i==6?' style="grid-column:span 2"':''}><h3>${t}</h3><small>${l.length} tools</small><div class="tg">${l.map(x=>`<span class="pill">${x}</span>`).join('')}</div></div>`).join('');
+
+$('tm').innerHTML=[1,8,2,4,6,9,3,11,5,10,7,12].map(n=>`<img class="zoom" src="img/t${n}.jpg" alt="Client message thanking Sofia">`).join('');
+
+/* envelopes */
+const work=[
+{k:"Project 01 · Finance",t:"Financial projections",s:"CashNear · Google Sheets",d:"CashNear: a four-year financial model in Google Sheets, from a business concept that won Best Business Proposal.",ticks:["Income statement, 2026–2029","Cash flow statement","Statement of financial position"],link:["Open the Google Sheet ↗","https://docs.google.com/spreadsheets/d/18UgNGRmZkr8AJFlDSwwtTSDg-vCJQd5uSjgAq52JtJY/edit?usp=sharing"],imgs:[["fin","CashNear financial statements"]],c:1},
+{k:"Project 02 · Web",t:"Website mockups",s:"4 sites · restaurants, bakery, finance",d:"Landing pages and site layouts for restaurants, a bakery and a financial services brand.",ticks:["Landing, about and product pages","Brand colors, type and imagery","Clear calls to action"],link:["View all mockups ↗","https://drive.google.com/drive/folders/1xN0lVBL0i1zuI7jVe5tM8KyjZFODzmY9"],imgs:[["mock_rest","Restaurant landing page"],["mock_best","Best sellers & subscribe"],["mock_fin","Financial services site"],["mock_bakery","Bakery shop"]],c:2},
+{k:"Project 03 · Design & video",t:"Graphic design & video",s:"Posters · 10+ viral videos",d:"Concept designs and short-form videos, including 10+ viral videos with up to 88K views each.",ticks:["Layout and typography","Color and visual style","Videos edited in CapCut and Canva"],link:["Watch my sample videos ↗","https://drive.google.com/drive/folders/1PvKvuupZxYIqHi1ZT8IMl1Ovf6XIjYOD?usp=sharing"],imgs:[["posters","Album cover, album poster and concert poster concepts"]],c:1}];
+const sheet=(x,n)=>x.t?`<span class="sh s${n} txt">${x.t}</span>`:`<span class="sh s${n}"><img src="img/${x.f}.jpg" alt="" style="--op:${x.op||'top'}"></span>`;
+const piles=[[{f:'fin',op:'left top'},{t:'Cash flow statement'},{t:'Statement of financial position'}],[{f:'mock_rest'},{f:'mock_bakery'},{f:'mock_fin'}],[{f:'posters',op:'center'},{f:'posters',op:'right center'},{f:'posters',op:'left center'}]];
+$('envs').innerHTML=work.map((w,i)=>`<button class="deck" data-i="${i}" aria-label="View project: ${w.t}"><span class="pile">${sheet(piles[i][2],3)}${sheet(piles[i][1],2)}${sheet(piles[i][0],1)}</span><span class="lbl"><span><h3>${w.t}</h3><p>${w.s}</p></span><span class="go">→</span></span></button>`).join('');
+const panel=$('panel');let opener=null;
+const show=i=>{const w=work[i];$('pkick').textContent=w.k;$('ptitle').textContent=w.t;$('pdesc').textContent=w.d;$('pticks').innerHTML=w.ticks.map(x=>`<li>${x}</li>`).join('');$('plink').textContent=w.link[0];$('plink').href=w.link[1];
+$('pimgs').style.setProperty('--c',w.c);$('pimgs').innerHTML=w.imgs.map(([f,c])=>`<figure><img class="zoom" src="img/${f}.jpg" alt="${c}">${w.c>1?`<figcaption>${c}</figcaption>`:''}</figure>`).join('');panel.classList.add('on');$('pclose').focus()};
+const hide=()=>{panel.classList.remove('on');if(opener){opener.focus();opener=null}};
+document.querySelectorAll('.deck').forEach(b=>{b.addEventListener('click',()=>{opener=b;show(+b.dataset.i)});
+ b.addEventListener('pointermove',e=>{if(still)return;const r=b.querySelector('.pile').getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;b.style.setProperty('--ry',x*16+'deg');b.style.setProperty('--rx',-y*16+'deg');b.style.setProperty('--shx',(50-x*100)+'%')});
+ b.addEventListener('pointerleave',()=>{b.style.setProperty('--ry','0deg');b.style.setProperty('--rx','0deg')})});
+$('pclose').addEventListener('click',hide);panel.addEventListener('click',e=>{if(e.target===panel)hide()});
+
+/* lightbox */
+const lb=$('lb'),li=lb.querySelector('img');
+document.addEventListener('click',e=>{const z=e.target.closest('.zoom');if(z){li.src=z.src;li.alt=z.alt;lb.classList.add('on');lb.querySelector('button').focus()}else if(lb.contains(e.target))lb.classList.remove('on')});
+document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(lb.classList.contains('on'))lb.classList.remove('on');else if(panel.classList.contains('on'))hide()});
+
+/* hero tag: swing + drag + flip, live clocks */
+const tf=z=>new Intl.DateTimeFormat('en-US',{hour:'numeric',minute:'2-digit',timeZone:z});
+const clk=()=>{try{$('tny').textContent=tf('America/New_York').format(new Date());$('tmn').textContent=tf('Asia/Manila').format(new Date())}catch(e){}};clk();setInterval(clk,15000);
+const rig=$('rig'),flip=$('flip'),sheens=[...rig.querySelectorAll('.sheen')];
+let th=still?0:.3,om=0,drag=false,moved=0,sx=0,sy=0,tgt=0;
+const setRig=()=>{rig.style.transform=`rotate(${th}rad)`;sheens.forEach(s=>s.style.setProperty('--sx',(50+th*120)+'%'))};
+const toggle=()=>flip.classList.toggle('back');
+flip.addEventListener('pointerdown',e=>{drag=true;moved=0;sx=e.clientX;sy=e.clientY;flip.setPointerCapture(e.pointerId)});
+flip.addEventListener('pointermove',e=>{if(!drag)return;moved=Math.max(moved,Math.hypot(e.clientX-sx,e.clientY-sy));const r=rig.parentElement.getBoundingClientRect();tgt=Math.max(-1.1,Math.min(1.1,-Math.atan2(e.clientX-(r.left+r.width/2),Math.max(40,e.clientY-r.top))))});
+flip.addEventListener('pointerup',()=>{if(!drag)return;drag=false;if(moved<6)toggle()});
+flip.addEventListener('pointercancel',()=>drag=false);
+flip.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle()}if(e.key==='ArrowLeft')om+=.04;if(e.key==='ArrowRight')om-=.04});
+const swing=()=>{if(!drag){om+=-.012*Math.sin(th)-.0035*om+Math.sin(performance.now()/1700)*.00012;th+=om}else{const p=th;th+=(tgt-th)*.35;om=th-p}setRig()};
+setRig();
+
+/* count-up numbers */
+const fmt=n=>n.toLocaleString('en-US');
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const el=e.target,to=+el.dataset.count,pre=el.dataset.pre||'',suf=el.dataset.suf||'',t0=performance.now();
+const step=t=>{const k=Math.min(1,(t-t0)/1600),v=Math.round(to*(1-Math.pow(1-k,3)));el.textContent=pre+fmt(v)+suf;if(k<1)requestAnimationFrame(step)};if(!still)requestAnimationFrame(step)}),{threshold:.6});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+
+/* scroll reveals */
+const rvEls=[...document.querySelectorAll('.head,.about>*,.res>*,.stk>.card,.tl li,.nums,.svc>.card,.promise,.certs>.card,.creds,.mc>*,.deck,.tk>.card,.dev>.card,.rates>.card,.incl,.steps>.card,.tm img,.contact .in>*')];
+rvEls.forEach(el=>{el.addEventListener('transitionend',e=>{if(e.target===el&&e.propertyName==='opacity'&&el.classList.contains('on')){el.classList.remove('rv','on');el.style.transitionDelay=''}});el.classList.add('rv');el.style.transitionDelay=Math.min([...el.parentElement.children].indexOf(el),6)*70+'ms'});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});rvEls.forEach(el=>io.observe(el));
+
+/* cursor glow + dust */
+const orb=$('orb'),dot=$('dot'),fine=matchMedia('(pointer:fine)').matches;
+let mx=innerWidth/2,my=innerHeight/2,ox=mx,oy=my;
+if(fine&&!still){addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;orb.style.opacity=1;dot.style.opacity=1});
+document.addEventListener('pointerover',e=>dot.classList.toggle('big',!!e.target.closest('a,button,.deck,.zoom,.flip')));
+document.addEventListener('pointerleave',()=>{orb.style.opacity=0;dot.style.opacity=0})}
+const cv=$('dust'),cx=cv.getContext('2d');let W=0,H=0,P=[];const dpr=Math.min(devicePixelRatio||1,2);
+const size=()=>{W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0)};
+const mk=y=>({x:Math.random()*W,y:y??Math.random()*H,r:Math.random()*1.6+.3,v:Math.random()*.22+.06,w:Math.random()*6.28,a:Math.random()*.45+.2,c:Math.random()<.5?'#f7dfa6':'#f08aa8'});
+size();addEventListener('resize',size);P=Array.from({length:Math.round(Math.min(55,W/24))},()=>mk());
+const loop=t=>{
+ swing();
+ ox+=(mx-ox)*.12;oy+=(my-oy)*.12;orb.style.transform=`translate(${ox}px,${oy}px)`;dot.style.transform=`translate(${mx}px,${my}px)`;
+ cx.clearRect(0,0,W,H);cx.shadowBlur=8;
+ for(const p of P){p.y-=p.v;p.w+=.01;p.x+=Math.sin(p.w)*.25;if(p.y<-10)Object.assign(p,mk(H+10));cx.fillStyle=cx.shadowColor=p.c;cx.globalAlpha=p.a*(.6+.4*Math.sin(t/600+p.w*3));cx.beginPath();cx.arc(p.x,p.y,p.r,0,6.28);cx.fill()}
+ cx.globalAlpha=1;requestAnimationFrame(loop)};
+if(!still)requestAnimationFrame(loop);
+}
+</script>
+</body>
+</html>
